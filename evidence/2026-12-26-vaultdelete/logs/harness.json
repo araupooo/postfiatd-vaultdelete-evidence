@@ -1,0 +1,259 @@
+{
+  "cases": [
+    {
+      "case": "tx_format_type67_delegatable_vaultid_required",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "feature_single_asset_vault_off_disabled",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "feature_on_no_flags_ok",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "vaultcreate_flag_bit_invalid_for_vaultdelete",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "universal_flags_allowed",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preflight_zero_vault_id_malformed",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preflight_nonzero_vault_id_ok",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preflight_only_check_no_existence_or_owner",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preclaim_missing_vault_no_entry",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preclaim_not_owner_no_permission",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preclaim_assets_available_positive_obligations",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preclaim_assets_available_negative_obligations",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preclaim_assets_total_positive_obligations",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preclaim_assets_total_negative_obligations",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preclaim_missing_share_issuance_object_not_found",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preclaim_issuance_issuer_not_pseudo_no_permission",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preclaim_outstanding_shares_positive_obligations",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preclaim_outstanding_shares_negative_obligations",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preclaim_all_zero_owner_ok",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preclaim_order_owner_before_assets",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preclaim_order_available_before_total_and_issuance",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preclaim_order_total_before_issuance",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preclaim_order_issuance_before_issuer_and_outstanding",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preclaim_order_issuer_before_outstanding",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "apply_missing_vault_tef_internal",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "apply_asset_holding_remove_failure_passthrough",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "apply_asset_holding_removed_first_effect",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "apply_missing_pseudo_account_bad_ledger",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "apply_missing_share_issuance_tef_internal",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "apply_owner_mptoken_absent_skipped",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "apply_owner_mptoken_present_removed",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "apply_owner_mptoken_remove_failure_passthrough",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "apply_issuance_dir_remove_failure_bad_ledger",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "apply_pseudo_owner_count_decrement_one",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "apply_issuance_erased_after_dir_remove",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "apply_pseudo_dir_remains_obligations",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "apply_pseudo_sle_missing_or_vaultid_mismatch_bad_ledger",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "apply_pseudo_balance_nonzero_obligations",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "apply_pseudo_owner_count_nonzero_obligations",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "apply_pseudo_dir_exists_obligations",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "apply_pseudo_account_erased_before_vault",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "apply_vault_dir_remove_failure_bad_ledger",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "apply_missing_owner_account_bad_ledger",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "apply_owner_count_decrement_two",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "apply_vault_erased_then_associate_asset",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "apply_success_full_effect_order",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "apply_no_asset_return_payment_leg",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "apply_order_asset_holding_before_issuance_destroy",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "apply_order_issuance_before_pseudo_destroy",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "apply_order_pseudo_checks_before_vault_dir_remove",
+      "detail": "ok",
+      "pass": true
+    }
+  ],
+  "digest": "9a246a57a0efa75183bed81c93c76d6bb120048544099a90d341453b4ba5e460",
+  "overall_pass": true,
+  "passed": 50,
+  "pin": "0085a1ff885d6a446369cf73a4430f75af22be55",
+  "total": 50
+}
